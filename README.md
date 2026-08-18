@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/luisoala-croissant-mcp-poc-badge.png)](https://mseep.ai/app/luisoala-croissant-mcp-poc)
+
 # Croissant MCP Server POC
 
 A Model Context Protocol (MCP) server POC for indexing and providing access to Croissant datasets.
